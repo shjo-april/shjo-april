@@ -4,7 +4,9 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), worki
 
 [**🏠 Homepage**](https://shjo-april.github.io/) · [**📄 CV**](https://shjo-april.github.io/cv/) · [<img src="https://shjo-april.github.io/assets/img/scholar.svg" height="14" alt=""/> **Google Scholar**](https://scholar.google.com/citations?user=xgP6q2YAAAAJ&hl=en) · [<img src="https://shjo-april.github.io/assets/img/openreview.png" height="14" alt=""/> **OpenReview**](https://openreview.net/profile?id=%7ESanghyun_Jo1) · [<img src="https://shjo-april.github.io/assets/img/orcid.svg" height="14" alt=""/> **ORCID**](https://orcid.org/0000-0001-5371-2069) · [<img src="https://shjo-april.github.io/assets/img/li.svg" height="14" alt=""/> **LinkedIn**](https://www.linkedin.com/in/sanghyun-jo-b61201238/) · [**✉️ Email**](mailto:shjo.april@gmail.com)
 
+- 🎓 **Incoming Integrated M.S./Ph.D. Student** at Seoul National University ([Graduate School of Artificial Intelligence](https://snuai.snu.ac.kr/)), starting Mar. 2027
 - 🔭 Research toward Physical AI: segmentation extending from images to video and 3D, interactive segmentation and editing, and multimodal distillation and quantization
+- ⭐ **Oral** papers: [**TRACE**](https://shjo-april.github.io/TRACE/) at **ICLR 2026** (Top 1.13%) and [**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) at **ACCV 2026** (Top ~3%)
 - 🧪 Recent obsession: your diffusion model is secretly a lot of things (edge detector included)
 - 🏭 At OGQ since 2017 (9+ years), shipping vision AI used by NAVER, Samsung, JTBC, K-water, and more
 - 📝 Reviewer for NeurIPS, ICLR, CVPR, ICCV, ECCV, ICML, MICCAI, AAAI and IJCV
