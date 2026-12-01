@@ -9,7 +9,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), worki
 - ⭐ **Oral** papers: [**TRACE**](https://shjo-april.github.io/TRACE/) at **ICLR 2026** (Top 1.13%) and [**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) at **ACCV 2026** (Top ~3%)
 - 🧪 Recent obsession: your diffusion model is secretly a lot of things (edge detector included)
 - 🏭 At OGQ since 2017 (9+ years), shipping vision AI used by NAVER, Samsung, JTBC, K-water, and more
-- 📝 Reviewer for NeurIPS, ICLR, CVPR, ICCV, ECCV, ICML, MICCAI, AAAI and IJCV
+- 📝 Reviewer for NeurIPS, ICLR, ICML, AAAI, CVPR, ICCV, ECCV, MICCAI, and IJCV
   - 🏆 [**Outstanding Reviewer**](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) at **CVPR 2025** (Top 5.6%, 711 of 12,593)
 - 💬 Always happy to chat about label-efficient learning: shjo.april@gmail.com
 
@@ -83,5 +83,5 @@ At OGQ I lead AI R&D that runs in production, not just in papers:
 - 🏷️ **Content tagging** for NAVER, Samsung and Yonhap News: tens of millions of images auto-tagged per day across 10 languages
 - 🛡️ **Content moderation** screening 59M+ creator assets for the OGQ markets (NAVER, SOOP, Chat+)
 - 🎬 **Generative AI for broadcast** with JTBC: AI virtual product placement, cutting post-production cost by ~35%
-- 🚁 **Public-safety video analytics** for K-water and the Korean National Police Agency: 42 nationwide on-premise sites, 5 KISA certifications
+- 🚁 **Public-safety video analytics** for K-water and the Korean National Police Agency: 42 nationwide on-premise sites, 5 KISA certifications, plus drone-based real-time analysis
 - 📟 **Edge AI** with EYENIX: NPU model compression for real-time inference on camera SoCs
