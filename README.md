@@ -67,7 +67,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 | `Under review` | Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models | ⚪ Co-Author | arXiv TBD |
 | `Under review` | **ReFOCUS**: Object-Centric Learning and Reframing for Multi-View Object Insertion | 🟡 **Co-First** | arXiv TBD |
 | `Under review` | **PatchGate**: Narrowing the Verbalization Gap with Intrinsic Object Inventories in Frozen Vision-Language Models | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2608.21819) |
-| `Under review` | [Edited Endpoints as Partial Goals for Image-to-Video Generation](https://wannagetacat.github.io/Edited-Endpoints-I2V/) | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.39179) |
+| `Under review` | [Edited Endpoints as Selective Goals for Image-to-Video Generation](https://wannagetacat.github.io/Edited-Endpoints-I2V/) | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.39179) |
 | `Under review` | **ReSwap**: Do Image Editing Judges Match Changes to the Request? | ⚪ Co-Author | arXiv TBD |
 | `Under review` | **HistFlow**: Transcriptional Optical Flow with Histological Priors Toward a Histopathology World Model | ⚪ Co-Author | arXiv TBD |
 | `Under review` | When Decodable Lesion Evidence Does Not Change the Answer: Auditing and Supplementing Whole-Slide Pathology VLMs | ⚪ Co-Author | arXiv TBD |
