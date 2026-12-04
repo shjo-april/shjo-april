@@ -63,7 +63,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 
 | Status | Paper | Role | Links |
 |---|---|---|---|
-| `Under review` | [**Depth-to-RGB**: Repurposing a Frozen Depth Estimator for Geometry-Guided Compositing](https://shjo-april.github.io/Depth2RGB/) | 🟡 **First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.09125) |
+| `Under review` | [**Depth-to-RGB**: Repurposing a Frozen Depth Estimator for Geometry-Guided Compositing](https://shjo-april.github.io/Depth2RGB/) | 🟡 **First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.09125) · [Code](https://github.com/shjo-april/Depth2RGB) |
 | `Under review` | [**ReState**: Noise-Level-Aware State Correction for Training-Free Object Removal in Few-Step Diffusion Models](https://tdrlee.github.io/ReState/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2610.21287) |
 | `Under review` | Compose Once, Sample Many: Amortized Composition of Diffusion Models | ⚪ Co-Author | arXiv TBD |
 | `Under review` | Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models | ⚪ Co-Author | arXiv TBD |
