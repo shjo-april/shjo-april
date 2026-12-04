@@ -9,7 +9,9 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 - ⭐ **Oral** papers: [**TRACE**](https://shjo-april.github.io/TRACE/) at **ICLR 2026** (Top 1.13%) and [**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) at **ACCV 2026** (Top ~3%)
 - 🧪 Recent obsession: your diffusion model is secretly a lot of things (edge detector included)
 - 🏭 At OGQ since 2017 (9+ years), shipping vision AI used by NAVER, Samsung, JTBC, K-water, and more
-- 📝 Reviewer for NeurIPS, ICLR, ICML, AAAI, CVPR, ICCV, ECCV, MICCAI, and IJCV
+- 📝 Reviewer
+  - Conferences: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AAAI, MICCAI, and others
+  - Journals: IJCV, IEEE TCSVT
   - 🏆 [**Outstanding Reviewer**](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) at **CVPR 2025** (Top 5.6%, 711 of 12,593)
 - 💬 Always happy to chat about label-efficient learning: sanghyun.jo@snu.ac.kr
 
