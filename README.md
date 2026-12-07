@@ -6,13 +6,13 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 
 - 🎓 **Incoming Integrated M.S./Ph.D. Student** at Seoul National University ([Graduate School of Artificial Intelligence](https://snuai.snu.ac.kr/)), starting Mar. 2027
 - 🔭 Research toward Physical AI: segmentation extending from images to video and 3D, interactive segmentation and editing, and multimodal distillation and quantization
-- ⭐ **Oral** papers: [**TRACE**](https://shjo-april.github.io/TRACE/) at **ICLR 2026** (Top 1.13%) and [**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) at **ACCV 2026** (Top ~3%)
+- ⭐ **Oral** papers: [**TRACE**](https://shjo-april.github.io/TRACE/) at **ICLR 2026** (Top 1%) and [**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) at **ACCV 2026** (Top ~3%)
 - 🧪 Recent obsession: your diffusion model is secretly a lot of things (edge detector included)
 - 🏭 At OGQ since 2017 (9+ years), shipping vision AI used by NAVER, Samsung, JTBC, K-water, and more
 - 📝 Reviewer
   - Conferences: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, AAAI, MICCAI, and others
   - Journals: IJCV, IEEE TCSVT
-  - 🏆 [**Outstanding Reviewer**](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) at **CVPR 2025** (Top 5.6%, 711 of 12,593)
+  - 🏆 [**Outstanding Reviewer**](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) at **CVPR 2025** (Top 5%, 711 of 12,593)
 - 💬 Always happy to chat about label-efficient learning: sanghyun.jo@snu.ac.kr
 
 ## 🔥 News
@@ -23,10 +23,10 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 - `2026.06` &nbsp;Two papers accepted to **ECCV 2026**: [**ISAC**](https://shjo-april.github.io/ISAC/), [**EraseLoRA**](https://shjo-april.github.io/EraseLoRA/)
 - `2026.06` &nbsp;[**GeneRAG**](https://hyeongsubkim.github.io/GeneRAG-project-page/) accepted to **MICCAI 2026**
 - `2026.05` &nbsp;[**ACE**](https://ziseoklee.github.io/projects/ACE/) accepted to **ICML 2026**
-- `2026.02` &nbsp;[**TRACE**](https://shjo-april.github.io/TRACE/) selected as an **Oral** at **ICLR 2026** ⭐ (Top 1.13%, 223 of 19,735)
+- `2026.02` &nbsp;[**TRACE**](https://shjo-april.github.io/TRACE/) selected as an **Oral** at **ICLR 2026** ⭐ (Top 1%, 224 of 19,525)
 - `2026.01` &nbsp;[**TRACE**](https://shjo-april.github.io/TRACE/) accepted to **ICLR 2026**
 - `2025.06` &nbsp;Two papers accepted to **ICCV 2025**: [**COIN**](https://shjo-april.github.io/COIN/), [**ELECT**](https://elect-diffusion.github.io/)
-- `2025.06` &nbsp;Named an [**Outstanding Reviewer**](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) at **CVPR 2025** 🏆 (Top 5.6%)
+- `2025.06` &nbsp;Named an [**Outstanding Reviewer**](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) at **CVPR 2025** 🏆 (Top 5%)
 
 <details>
 <summary>Earlier news</summary>
@@ -44,7 +44,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 
 | Venue | Paper | Role | Links |
 |---|---|---|---|
-| `ICLR 2026` ⭐ **Oral** (Top 1.13%) | [**TRACE**: Your Diffusion Model is Secretly an Instance Edge Detector](https://shjo-april.github.io/TRACE/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2503.07982) · [OpenReview](https://openreview.net/forum?id=BjElYlJKMj) · [Code](https://github.com/shjo-april/TRACE) |
+| `ICLR 2026` ⭐ **Oral** (Top 1%) | [**TRACE**: Your Diffusion Model is Secretly an Instance Edge Detector](https://shjo-april.github.io/TRACE/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2503.07982) · [OpenReview](https://openreview.net/forum?id=BjElYlJKMj) · [Code](https://github.com/shjo-april/TRACE) |
 | `ACCV 2026` ⭐ **Oral** (Top ~3%)<br/>`NeurIPS 2026 Workshop ASCI` **Spotlight** (Top-10, non-archival) | [**Chain-of-Prompts**: One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation](https://shjo-april.github.io/Chain-of-Prompts/) | 🟡 **First Author** | [arXiv](https://arxiv.org/abs/2605.29429) · [Code](https://github.com/shjo-april/Chain-of-Prompts) |
 | `ECCV 2026` | [**ISAC**: Training-Free Instance-to-Semantic Attention Control for Multi-Instance Generation](https://shjo-april.github.io/ISAC/) | 🟡 **Co-First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2505.20935) · [Code](https://github.com/shjo-april/ISAC) |
 | `ECCV 2026` | [**EraseLoRA**: MLLM-Driven Foreground Exclusion and Background Subtype Aggregation for Dataset-Free Object Removal](https://shjo-april.github.io/EraseLoRA/) | 🟡 **Co-First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2512.21545) · [Code](https://github.com/shjo-april/EraseLoRA) |
