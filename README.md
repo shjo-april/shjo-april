@@ -6,7 +6,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 
 - 🎓 **Incoming Integrated M.S./Ph.D. Student** at Seoul National University ([Graduate School of Artificial Intelligence](https://snuai.snu.ac.kr/)), starting Mar. 2027
 - 🔭 Research toward Physical AI: segmentation extending from images to video and 3D, interactive segmentation and editing, and multimodal distillation and quantization
-- ⭐ **Oral** papers: [**TRACE**](https://shjo-april.github.io/TRACE/) at **ICLR 2026** (Top 1%) and [**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) at **ACCV 2026** (Top ~3%)
+- ⭐ **Oral** papers: [**TRACE**](https://shjo-april.github.io/TRACE/) at **ICLR 2026** (Top 1%) and [**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) at **ACCV 2026** (Top 2%)
 - 🧪 Recent obsession: your diffusion model is secretly a lot of things (edge detector included)
 - 🏭 At OGQ since 2017 (9+ years), shipping vision AI used by NAVER, Samsung, JTBC, K-water, and more
 - 📝 Reviewer
@@ -18,7 +18,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 ## 🔥 News
 
 - `2026.10` &nbsp;[**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) selected as a **Spotlight** at **NeurIPS 2026 Workshop** ASCI (Top-10, non-archival)
-- `2026.10` &nbsp;[**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) selected as an **Oral** at **ACCV 2026** ⭐ (Top ~3%)
+- `2026.10` &nbsp;[**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) selected as an **Oral** at **ACCV 2026** ⭐ (Top 2%, 36 of 1,308)
 - `2026.09` &nbsp;[**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) accepted to **ACCV 2026**
 - `2026.06` &nbsp;Two papers accepted to **ECCV 2026**: [**ISAC**](https://shjo-april.github.io/ISAC/), [**EraseLoRA**](https://shjo-april.github.io/EraseLoRA/)
 - `2026.06` &nbsp;[**GeneRAG**](https://hyeongsubkim.github.io/GeneRAG-project-page/) accepted to **MICCAI 2026**
@@ -45,7 +45,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 | Venue | Paper | Role | Links |
 |---|---|---|---|
 | `ICLR 2026` ⭐ **Oral** (Top 1%) | [**TRACE**: Your Diffusion Model is Secretly an Instance Edge Detector](https://shjo-april.github.io/TRACE/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2503.07982) · [OpenReview](https://openreview.net/forum?id=BjElYlJKMj) · [Code](https://github.com/shjo-april/TRACE) |
-| `ACCV 2026` ⭐ **Oral** (Top ~3%)<br/>`NeurIPS 2026 Workshop ASCI` **Spotlight** (Top-10, non-archival) | [**Chain-of-Prompts**: One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation](https://shjo-april.github.io/Chain-of-Prompts/) | 🟡 **First Author** | [arXiv](https://arxiv.org/abs/2605.29429) · [Code](https://github.com/shjo-april/Chain-of-Prompts) |
+| `ACCV 2026` ⭐ **Oral** (Top 2%)<br/>`NeurIPS 2026 Workshop ASCI` **Spotlight** (Top-10, non-archival) | [**Chain-of-Prompts**: One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation](https://shjo-april.github.io/Chain-of-Prompts/) | 🟡 **First Author** | [arXiv](https://arxiv.org/abs/2605.29429) · [Code](https://github.com/shjo-april/Chain-of-Prompts) |
 | `ECCV 2026` | [**ISAC**: Training-Free Instance-to-Semantic Attention Control for Multi-Instance Generation](https://shjo-april.github.io/ISAC/) | 🟡 **Co-First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2505.20935) · [Code](https://github.com/shjo-april/ISAC) |
 | `ECCV 2026` | [**EraseLoRA**: MLLM-Driven Foreground Exclusion and Background Subtype Aggregation for Dataset-Free Object Removal](https://shjo-april.github.io/EraseLoRA/) | 🟡 **Co-First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2512.21545) · [Code](https://github.com/shjo-april/EraseLoRA) |
 | `ICML 2026` | [**ACE**: On the Collapse of Generative Paths: A Criterion and Correction for Diffusion Steering](https://ziseoklee.github.io/projects/ACE/) | ⚪ Co-Author | [arXiv](https://arxiv.org/abs/2512.10339) · [OpenReview](https://openreview.net/forum?id=emv2qsi3TG) · [Code](https://github.com/ziseoklee/ACE) |
@@ -66,11 +66,11 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 | `Under review` | [**Depth-to-RGB**: Repurposing a Frozen Depth Estimator for Geometry-Guided Compositing](https://shjo-april.github.io/Depth2RGB/) | 🟡 **First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.09125) · [Code](https://github.com/shjo-april/Depth2RGB) |
 | `Under review` | [**ReState**: Noise-Level-Aware State Correction for Training-Free Object Removal in Few-Step Diffusion Models](https://tdrlee.github.io/ReState/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2610.21287) |
 | `Under review` | Compose Once, Sample Many: Amortized Composition of Diffusion Models | ⚪ Co-Author | arXiv TBD |
-| `Under review` | Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models | ⚪ Co-Author | arXiv TBD |
+| `Under review` | [Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models](https://jihyungko.github.io/oqer/) | ⚪ Co-Author | arXiv TBD |
 | `Under review` | **ReFOCUS**: Object-Centric Learning and Reframing for Multi-View Object Insertion | 🟡 **Co-First** | arXiv TBD |
-| `Under review` | **PatchGate**: Narrowing the Verbalization Gap with Intrinsic Object Inventories in Frozen Vision-Language Models | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2608.21819) |
+| `Under review` | [Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while Reducing Hallucination](https://jihyungko.github.io/patchgate/) | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2608.21819) |
 | `Under review` | [Edited Endpoints as Selective Goals for Image-to-Video Generation](https://wannagetacat.github.io/Edited-Endpoints-I2V/) | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.39179) |
-| `Under review` | [**ReSwap**: Do Image Editing Judges Match Changes to the Request?](https://wannagetacat.github.io/ReSwap/) | 🟡 **Co-Corresponding** | arXiv TBD |
+| `Under review` | [**ReSwap**: Do Image Editing Judges Match Changes to the Request?](https://wannagetacat.github.io/ReSwap/) | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2612.16052) · [Benchmark](https://huggingface.co/datasets/sihyuun/ReSwap) |
 | `Under review` | **HistFlow**: Transcriptional Optical Flow with Histological Priors Toward a Histopathology World Model | ⚪ Co-Author | arXiv TBD |
 | `Under review` | When Decodable Lesion Evidence Does Not Change the Answer: Auditing and Supplementing Whole-Slide Pathology VLMs | ⚪ Co-Author | arXiv TBD |
 | `Under review` | **LiftConsensus**: Lifting 2D Change Evidence into 3D via Multi-View Spatial Consensus for Retail Change Detection | ⚪ Co-Author | arXiv TBD |
