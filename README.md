@@ -17,6 +17,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 
 ## 🔥 News
 
+- `2026.12` &nbsp;Three papers accepted to **ICLR 2027**: [**D2R**](https://shjo-april.github.io/Depth2RGB/), [**ReState**](https://tdrlee.github.io/ReState/), [**OQER**](https://jihyungko.github.io/oqer/)
 - `2026.10` &nbsp;[**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) selected as a **Spotlight** at **NeurIPS 2026 Workshop** ASCI (Top-10, non-archival)
 - `2026.10` &nbsp;[**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) selected as an **Oral** at **ACCV 2026** ⭐ (Top 2%, 36 of 1,308)
 - `2026.09` &nbsp;[**CoP**](https://shjo-april.github.io/Chain-of-Prompts/) accepted to **ACCV 2026**
@@ -44,6 +45,9 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 
 | Venue | Paper | Role | Links |
 |---|---|---|---|
+| `ICLR 2027` | [**Depth-to-RGB**: Repurposing a Frozen Depth Estimator for Geometry-Guided Compositing](https://shjo-april.github.io/Depth2RGB/) | 🟡 **First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.09125) · [Code](https://github.com/shjo-april/Depth2RGB) |
+| `ICLR 2027` | [**ReState**: Noise-Level-Aware State Correction for Training-Free Object Removal in Few-Step Diffusion Models](https://tdrlee.github.io/ReState/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2610.21287) |
+| `ICLR 2027` | [**OQER**: Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models](https://jihyungko.github.io/oqer/) | ⚪ Co-Author | arXiv TBD |
 | `ICLR 2026` ⭐ **Oral** (Top 1%) | [**TRACE**: Your Diffusion Model is Secretly an Instance Edge Detector](https://shjo-april.github.io/TRACE/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2503.07982) · [OpenReview](https://openreview.net/forum?id=BjElYlJKMj) · [Code](https://github.com/shjo-april/TRACE) |
 | `ACCV 2026` ⭐ **Oral** (Top 2%)<br/>`NeurIPS 2026 Workshop ASCI` **Spotlight** (Top-10, non-archival) | [**Chain-of-Prompts**: One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation](https://shjo-april.github.io/Chain-of-Prompts/) | 🟡 **First Author** | [arXiv](https://arxiv.org/abs/2605.29429) · [Code](https://github.com/shjo-april/Chain-of-Prompts) |
 | `ECCV 2026` | [**ISAC**: Training-Free Instance-to-Semantic Attention Control for Multi-Instance Generation](https://shjo-april.github.io/ISAC/) | 🟡 **Co-First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2505.20935) · [Code](https://github.com/shjo-april/ISAC) |
@@ -63,10 +67,7 @@ I'm a **Core External Researcher** at [SNU AIBL](https://aibl.snu.ac.kr/), advis
 
 | Status | Paper | Role | Links |
 |---|---|---|---|
-| `Under review` | [**Depth-to-RGB**: Repurposing a Frozen Depth Estimator for Geometry-Guided Compositing](https://shjo-april.github.io/Depth2RGB/) | 🟡 **First & Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.09125) · [Code](https://github.com/shjo-april/Depth2RGB) |
-| `Under review` | [**ReState**: Noise-Level-Aware State Correction for Training-Free Object Removal in Few-Step Diffusion Models](https://tdrlee.github.io/ReState/) | 🟡 **Co-First** | [arXiv](https://arxiv.org/abs/2610.21287) |
 | `Under review` | Compose Once, Sample Many: Amortized Composition of Diffusion Models | ⚪ Co-Author | arXiv TBD |
-| `Under review` | [Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models](https://jihyungko.github.io/oqer/) | ⚪ Co-Author | arXiv TBD |
 | `Under review` | **ReFOCUS**: Object-Centric Learning and Reframing for Multi-View Object Insertion | 🟡 **Co-First** | arXiv TBD |
 | `Under review` | [Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while Reducing Hallucination](https://jihyungko.github.io/patchgate/) | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2608.21819) |
 | `Under review` | [Edited Endpoints as Selective Goals for Image-to-Video Generation](https://wannagetacat.github.io/Edited-Endpoints-I2V/) | 🟡 **Co-Corresponding** | [arXiv](https://arxiv.org/abs/2610.39179) |
